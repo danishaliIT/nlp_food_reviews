@@ -40,19 +40,3 @@ python main.py
 📊 Dataset
 The model is trained on the Yelp Restaurant Reviews dataset, focusing on text reviews to predict customer sentiment (Stars/Rating).
 
-🤝 Contributing
-Feel free to fork this repository and submit pull requests.
-
-Author: Danish Ali (danishaliIT)
-
-
----
-
-### ⚠️ Ek Important Cheez (Model Weights)
-Aapne "heavy model" upload nahi kiya (jo sahi hai), lekin agar koi doosra banda `main.py` chalayega to kya code crash karega?
-
-* **Agar `main.py` saved model load karne ki koshish karega** (jo wahan nahi hai), to error ayega.
-* **Solution:** README mein maine "Model Setup" section add kar diya hai taake user ko pata ho ke usay shayad khud train karna parega ya weights download karne honge.
-
-**Next Step:**
-GitHub par **"Add a README"** button click karein (jo doosri image mein dikh raha hai) aur upar wala tex
